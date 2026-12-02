@@ -61,6 +61,19 @@ Unplanned cell stops cost `$400` to `$2,500` per hour on factory floors. Keep di
 - [ISO `10218-2:2025` & ISO/TS `15066` Cobot Safety Calculator](https://roboticsengineering.in/iso-10218-iso-ts-15066-cobot-safety-guide/)
 - [Cobot vs 6-Axis Industrial Robot ROI Calculator](https://roboticsengineering.in/cobot-vs-industrial-robot-roi-calculator/)
 
+## US & Global OEM Chiller, Compressor, Pump, Flowmeter & PowerFlex Alarm Guides
+
+- [PowerFlex 525 / 753 / 755 Fault Codes](https://engitech.in/allen-bradley-powerflex-525-753-755-fault-codes-troubleshooting/)
+- [Elektronikon Compressor Fault & Warning Codes](https://engitech.in/atlas-copco-elektronikon-fault-codes-warning-troubleshooting/)
+- [Intellisys & Xe-Series Compressor Alarms](https://engitech.in/ingersoll-rand-intellisys-xe-air-compressor-fault-codes/)
+- [Carrier 30XA / 30RB / 30HX Alarm Codes](https://engitech.in/carrier-30xa-30rb-30hx-chiller-alarm-fault-codes-troubleshooting/)
+- [Trane CGAM / RTAC / RTAA Diagnostic Codes](https://engitech.in/trane-cgam-rtac-rtaa-chiller-diagnostic-fault-codes/)
+- [Grundfos MLE / MGE / CUE / MAGNA3 Codes](https://engitech.in/grundfos-pump-alarm-fault-codes-cue-mle-magna3-troubleshooting/)
+- [Promag / Promass / Prosonic NAMUR Codes](https://engitech.in/endress-hauser-promag-promass-prosonic-error-codes-troubleshooting/)
+- [Rosemount 3051 & 8700 HART Error Codes](https://engitech.in/rosemount-3051-8700-transmitter-error-codes-hart-troubleshooting/)
+- [Spirax Sarco & Armstrong Steam Trap Guide](https://engitech.in/spirax-sarco-armstrong-steam-trap-failure-testing-sizing-guide/)
+- [Pulse-Jet Baghouse High dP (> 6 in. WC) Fix](https://engitech.in/donaldson-torit-pulse-jet-baghouse-differential-pressure-troubleshooting/)
+
 ## Open-Source Offline CSV/JSON & Python Repos
 
 - [industrial-vfd-fault-codes-and-engineering-tables](https://github.com/Jignesh257/industrial-vfd-fault-codes-and-engineering-tables)
