@@ -30,6 +30,21 @@ Record drive sub-codes before cycling breaker power (`r0949` on Siemens SINAMICS
 - [Saturated Steam Table & Pressure-Temp Calculator (IAPWS)](https://engitech.in/saturated-steam-table-pressure-temperature-calculator/)
 - [Transformer kVA & Bolted Short-Circuit Fault Current Calculator](https://engitech.in/transformer-kva-short-circuit-calculator/)
 
+## Thermal, Drying, Air Handling & Structural Calculators (US Imperial + SI)
+
+- [Industrial Dryer Evaporation, Steam & Fuel Duty Calculator](https://engitech.in/dryer-heat-load-calculator/) | [Drum Dryer vs Rotary Dryer Diagram & Steam Specs](https://engitech.in/drum-dryer-rotary-dryer-diagram-and-uses/)
+- [Cyclone Dust Collector Cut-Size (`d50`) & Inlet Velocity Calculator](https://engitech.in/cyclone-dust-collector-cut-size-calculator/) | [Baghouse Air-to-Cloth Sizing Calculator](https://engitech.in/bag-filter-sizing-calculator/)
+- [Industrial Fan & Blower Shaft Power Calculator (`ACFM` / `m3/h`)](https://engitech.in/fan-blower-power-calculator/) | [Dew Point & Wet-Bulb Calculator](https://engitech.in/dew-point-humidity-calculator/)
+- [Steam Boiler Efficiency & Fuel Burn Calculator](https://engitech.in/boiler-efficiency-fuel-consumption-calculator/) | [Cooling Tower Evaporation, Blowdown & Makeup Calculator](https://engitech.in/cooling-tower-evaporation-makeup-calculator/)
+- [Shell, Plate & Finned-Tube Heat Exchanger LMTD Calculator](https://engitech.in/heat-exchanger-lmtd-calculator/) | [ASME Section VIII Div. 1 Pressure Vessel Thickness Calculator](https://engitech.in/pressure-vessel-shell-thickness-calculator/)
+- [Orifice Plate & Venturi DP Flow Calculator](https://engitech.in/orifice-plate-venturi-flow-calculator/) | [Pipe Schedule ID & Filled Weight Calculator](https://engitech.in/pipe-schedule-dimensions-weight-calculator/)
+- [NEMA & IEC 3-Phase Motor Full-Load Amps (`FLA`) Chart (`0.5-400 HP`)](https://engitech.in/nema-iec-motor-full-load-amps-chart-kw-hp/) | [Electric Motor FLA & Starter Calculator](https://engitech.in/electric-motor-fla-starter-calculator/)
+- [O-Ring & Elastomer Chemical Compatibility Chart (`Viton`, `EPDM`, `NBR`, `PTFE`, `FFKM`)](https://engitech.in/o-ring-chemical-compatibility-chart-viton-epdm-nbr/)
+- [ASTM E140 Rockwell `HRC`, Brinell `HB` & Vickers `HV` Hardness Chart](https://engitech.in/hardness-conversion-chart-hrc-hb-hv/) | [Structural Beam Deflection & Bending Stress Calculator](https://engitech.in/beam-deflection-calculator/)
+- [Gear Reducer Ratio & Output Torque Calculator](https://engitech.in/gear-reducer-calculator/) | [Hydraulic Cylinder Force & Rod Speed Calculator](https://engitech.in/hydraulic-cylinder-calculator/)
+- [Belt Conveyor Throughput Calculator (`ISO 5048`)](https://engitech.in/belt-conveyor-capacity-calculator/) | [Screw Conveyor Capacity Calculator](https://engitech.in/screw-conveyor-capacity-calculator/)
+- [Interactive 3D Industrial Equipment Cutaway Explorer](https://engitech.in/3d-equipment-explorer/) | [Verified Industrial Manufacturers & OEM Directory (`29+` Profiles)](https://engitech.in/suppliers/)
+
 ## Industrial Robot Alarms, Cobots, ROS 2 & Stepper Drivers
 
 Unplanned cell stops cost `$400` to `$2,500` per hour on factory floors. Keep direct OEM recovery checklists bookmarked ahead of shift handovers:

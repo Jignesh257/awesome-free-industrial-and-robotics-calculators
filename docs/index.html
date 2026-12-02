@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free Industrial Engineering &amp; Robotics Calculators + OEM Fault Code Directory</title>
-<meta name="description" content="Instant searchable directory of 35+ free zero-login industrial calculators, ASME/IEC standards charts, VFD and robot alarm recovery checklists from EngiTech.in and RoboticsEngineering.in.">
+<title>69+ Free Industrial Engineering &amp; Robotics Calculators + ASME/IEC/VFD Charts</title>
+<meta name="description" content="Searchable directory of 69+ free zero-login US Imperial and SI Metric industrial engineering calculators, ASME B16.5/B36.10 charts, PT100 tables, VFD fault codes, and robot alarm guides.">
 <style>
 :root{--bg:#f7f8fa;--card:#fff;--ink:#111827;--muted:#4b5563;--brand:#0b63f3;--border:#e5e7eb}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
-header{margin-bottom:22px}h1{font-size:1.85rem;margin:0 0 8px}p.lead{color:var(--muted);margin:0 0 16px;max-width:740px}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 18px 60px}
+header{margin-bottom:22px}h1{font-size:1.85rem;margin:0 0 8px}p.lead{color:var(--muted);margin:0 0 16px;max-width:780px}
 #q{width:100%;padding:12px 14px;font-size:1rem;border:1px solid #cbd5e1;border-radius:10px;background:#fff}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
 .tab{padding:7px 13px;border:1px solid var(--border);background:#fff;border-radius:999px;cursor:pointer;font-size:.9rem}
@@ -27,67 +27,95 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--border);font-
 <body>
 <div class="wrap">
 <header>
-  <h1>Free Industrial &amp; Robotics Engineering Calculators + OEM Fault Directory</h1>
-  <p class="lead">Zero-login dual-unit (SI Metric &amp; US Imperial) sizing calculators, ASME/IEC/ISO charts, and step-by-step VFD, PLC, robot alarm, and ROS 2 troubleshooting checklists maintained by <a href="https://engitech.in/">EngiTech.in</a> and <a href="https://roboticsengineering.in/">RoboticsEngineering.in</a>.</p>
-  <input id="q" type="search" placeholder="Filter by fault code, standard, or tool (e.g. F30001, SRVO-062, PT100, Cv, ROS 2, TMC2209)..." aria-label="Search tools and fault codes">
+  <h1>69+ Free Industrial &amp; Robotics Engineering Calculators + ASME/IEC/VFD Directory</h1>
+  <p class="lead">Zero-login dual-unit (US Imperial &amp; SI Metric) sizing calculators, ASME B16.5/B36.10, IEC 60751 PT100, SKF bearing &amp; NEMA FLA charts, and OEM VFD/robot fault checklists maintained by <a href="https://engitech.in/engineering-tools/">EngiTech.in</a>, <a href="https://engitech.in/suppliers/">EngiTech Verified Suppliers</a>, and <a href="https://roboticsengineering.in/tools/">RoboticsEngineering.in</a>.</p>
+  <input id="q" type="search" placeholder="Search 50+ tools &amp; standards (e.g. ASME B16.5, Schedule 40, Cyclone d50, Boiler, PT100, Cv, F30001, SRVO-062)..." aria-label="Search tools and fault codes">
   <div class="tabs" id="tabs">
-    <button class="tab active" data-cat="all">All</button>
-    <button class="tab" data-cat="vfd">VFD Faults</button>
-    <button class="tab" data-cat="process">Process &amp; Piping</button>
-    <button class="tab" data-cat="robot">Robot Alarms</button>
-    <button class="tab" data-cat="ros">ROS 2 &amp; Embedded</button>
+    <button class="tab active" data-cat="all">All (50)</button>
+    <button class="tab" data-cat="process">Process, Piping, Thermal &amp; Mechanical</button>
+    <button class="tab" data-cat="vfd">VFD Faults &amp; Electrical</button>
+    <button class="tab" data-cat="robot">Robot Alarms &amp; ROI</button>
+    <button class="tab" data-cat="ros">ROS 2 &amp; Controls</button>
   </div>
 </header>
-<div class="grid" id="grid"></div>
+<div class="grid" id="grid">
+<article class="card" data-c="vfd"><div><span class="badge">Siemens SINAMICS</span><h2>Siemens G120 / V20 VFD Fault Codes Hub</h2><p>Complete SINAMICS fault & alarm table with live motor FLA check.</p></div><a href="https://engitech.in/siemens-sinamics-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Siemens SINAMICS</span><h2>F30001 & F07801 Overcurrent Checklist</h2><p>r0949 sub-code capture, 1000 V DC megger limits, p1200 Flying Restart.</p></div><a href="https://engitech.in/siemens-sinamics-f30001-f07801-overcurrent-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">ABB Drives</span><h2>ABB ACS580 / ACS880 VFD Fault Codes Hub</h2><p>Complete ABB industrial drive fault reference, parameters & fixes.</p></div><a href="https://engitech.in/abb-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">ABB Drives</span><h2>ACS580 / ACS880 Fault 2330 & 2310 Fix</h2><p>Earth leakage capacitance limits past 75 m, EMC screw on IT grids.</p></div><a href="https://engitech.in/abb-acs580-acs880-2330-earth-leakage-2310-overcurrent-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Danfoss VLT</span><h2>Danfoss VLT FC51 / FC302 Fault Hub</h2><p>Alarms, warnings, AMA auto-tuning & trip reset table.</p></div><a href="https://engitech.in/danfoss-vlt-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Delta VFD</span><h2>Delta MS300 / VFD-E / C2000 Fault Hub</h2><p>ocA, GFF, ovd, oH1 error list & parameter diagnostics.</p></div><a href="https://engitech.in/delta-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Schneider Altivar</span><h2>Schneider Altivar ATV320 / ATV630 Hub</h2><p>OCF, SCF1, OBF, OPF2 fault diagnostics & decel ramp fixes.</p></div><a href="https://engitech.in/schneider-altivar-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Yaskawa</span><h2>Yaskawa GA700 / A1000 / V1000 Fault Hub</h2><p>oC, GF, ov, oL2 alarm reference & U2 fault trace checks.</p></div><a href="https://engitech.in/yaskawa-vfd-fault-codes-troubleshooting/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Multi-Brand Tool</span><h2>Interactive VFD Fault Code Troubleshooter</h2><p>Search 55+ alarm codes across ABB, Siemens, Danfoss, Delta, Schneider & Yaskawa.</p></div><a href="https://engitech.in/vfd-fault-code-troubleshooter/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Electrical</span><h2>NEMA & IEC 3-Phase Motor FLA Chart (0.5-400 HP)</h2><p>Full-load amps at 208V, 230V, 400V, 415V, 460V & 575V + starter sizing.</p></div><a href="https://engitech.in/nema-iec-motor-full-load-amps-chart-kw-hp/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Electrical</span><h2>Electric Motor FLA, Contactor & Overload Sizer</h2><p>IEC 60947-4-1 / NEC 430 breaker, wire & overload relay calculator.</p></div><a href="https://engitech.in/electric-motor-fla-starter-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Electrical</span><h2>AWG to mm2 Cable & 3-Phase Voltage Drop Calc</h2><p>Copper/aluminum voltage drop % over cable run distance.</p></div><a href="https://engitech.in/awg-to-mm2-cable-size-voltage-drop-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="vfd"><div><span class="badge">Electrical</span><h2>Transformer kVA & Short-Circuit Current Calc</h2><p>3-phase kVA load sizing and bolted secondary fault current (kA).</p></div><a href="https://engitech.in/transformer-kva-short-circuit-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Dryers</span><h2>Industrial Dryer Evaporation, Heat & Fuel Calc</h2><p>Mass & energy balance in lb/hr, MMBTU/hr, PSIG steam or kg/h, kW.</p></div><a href="https://engitech.in/dryer-heat-load-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Dryers</span><h2>Drum Dryer vs Rotary Dryer Diagram & Sizing</h2><p>Conduction cylinder vs convective flight shell specs & live sizer.</p></div><a href="https://engitech.in/drum-dryer-rotary-dryer-diagram-and-uses/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Air & Dust</span><h2>Cyclone Dust Collector Cut-Size (d50) Calc</h2><p>Lapple d50 micron cut-point, inlet velocity & Stairmand pressure drop.</p></div><a href="https://engitech.in/cyclone-dust-collector-cut-size-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Air & Dust</span><h2>Baghouse Dust Filter Air-to-Cloth Calculator</h2><p>Pulse-jet filter area, bag count, can velocity & ACFM sizing.</p></div><a href="https://engitech.in/bag-filter-sizing-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Air & Dust</span><h2>Fan & Blower Power Calculator (Fan Laws)</h2><p>Static pressure (in. WC / Pa), ACFM airflow, brake HP & VFD cube law.</p></div><a href="https://engitech.in/fan-blower-power-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Thermal</span><h2>Steam Boiler Efficiency & Fuel Burn Calculator</h2><p>Direct/indirect boiler efficiency, blowdown loss & gas/oil burn.</p></div><a href="https://engitech.in/boiler-efficiency-fuel-consumption-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Thermal</span><h2>Cooling Tower Evaporation & Makeup Water Calc</h2><p>Range, cycles of concentration, drift, blowdown & GPM makeup.</p></div><a href="https://engitech.in/cooling-tower-evaporation-makeup-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Thermal</span><h2>Heat Exchanger LMTD & Surface Area Calculator</h2><p>Counter/parallel flow LMTD, F-correction & U*A heat duty.</p></div><a href="https://engitech.in/heat-exchanger-lmtd-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Thermal</span><h2>Saturated Steam Table & Enthalpy Calculator</h2><p>IAPWS pressure-temperature saturation table in PSIG & bar(g).</p></div><a href="https://engitech.in/saturated-steam-table-pressure-temperature-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Vessels</span><h2>ASME VIII-1 Pressure Vessel Shell Thickness Calc</h2><p>Internal pressure cylindrical shell & ellipsoidal head thickness.</p></div><a href="https://engitech.in/pressure-vessel-shell-thickness-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Piping</span><h2>ASME B36.10 Pipe Schedule 40 & 80 Chart</h2><p>NPS 1/8 to 24 in OD, wall thickness, ID & water-filled lb/ft / kg/m.</p></div><a href="https://engitech.in/asme-b36-10-pipe-schedule-40-80-dimensions-chart/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Piping</span><h2>Pipe Schedule Dimensions & Weight Calculator</h2><p>Instant pipe ID, flow area, steel mass & hydrotest water weight.</p></div><a href="https://engitech.in/pipe-schedule-dimensions-weight-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Flanges</span><h2>ASME B16.5 Flange Chart (Class 150 & 300)</h2><p>OD, bolt circle, stud diameter/count & gasket dimensions.</p></div><a href="https://engitech.in/asme-b16-5-flange-dimensions-chart-class-150-300/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Valves & Flow</span><h2>Control Valve Cv & Kv Sizing Calculator</h2><p>ISA-75.01 liquid/gas Cv, choked delta-P & cavitation check.</p></div><a href="https://engitech.in/control-valve-cv-kv-sizing-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Valves & Flow</span><h2>Orifice Plate & Venturi DP Flow Calculator</h2><p>ISO 5167 differential pressure vs volumetric & mass flow.</p></div><a href="https://engitech.in/orifice-plate-venturi-flow-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Pumps</span><h2>Centrifugal Pump Power & Motor Size Calculator</h2><p>Hydraulic HP/kW, brake shaft power & API 610 motor margin.</p></div><a href="https://engitech.in/pump-power-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Seals</span><h2>O-Ring Chemical Compatibility Chart</h2><p>30 industrial fluids rated across Viton, EPDM, NBR, PTFE & FFKM.</p></div><a href="https://engitech.in/o-ring-chemical-compatibility-chart-viton-epdm-nbr/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Instrumentation</span><h2>IEC 60751 PT100 RTD Resistance & TC Chart</h2><p>-200 C to +850 C Callendar-Van Dusen ohms + Type K/J mV.</p></div><a href="https://engitech.in/pt100-rtd-resistance-table-iec-60751-chart/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Instrumentation</span><h2>4-20 mA PLC Raw Count Scaling Calculator</h2><p>Linear/square-root transmitter engineering unit & NAMUR NE43 check.</p></div><a href="https://engitech.in/4-20ma-scaling-formula-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Mechanical</span><h2>SKF / FAG / NSK Bearing Size Chart</h2><p>6000, 6200, 6300, 22200 & 30200 bore, OD & width lookup.</p></div><a href="https://engitech.in/skf-fag-nsk-bearing-dimensions-size-chart/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Mechanical</span><h2>ISO 281 Bearing L10 Life Calculator</h2><p>Dynamic C/P load life in million revolutions & operating hours.</p></div><a href="https://engitech.in/bearing-life-l10-number-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Mechanical</span><h2>Metric & SAE Imperial Bolt Torque Chart</h2><p>ISO 898-1 Class 8.8/10.9/12.9 & SAE Grade 5/8 dry vs lubed torque.</p></div><a href="https://engitech.in/bolt-torque-chart-metric-imperial/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Materials</span><h2>ASTM E140 Hardness Chart (HRC, HB, HV)</h2><p>Rockwell C, Brinell, Vickers & tensile strength MPa/ksi conversion.</p></div><a href="https://engitech.in/hardness-conversion-chart-hrc-hb-hv/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">Structural</span><h2>Beam Deflection & Bending Stress Calculator</h2><p>Simply supported & cantilever steel beam deflection & I-section check.</p></div><a href="https://engitech.in/beam-deflection-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">3D & Directory</span><h2>3D Industrial Equipment Cutaway Explorer</h2><p>Interactive rotary spray dryer, centrifugal pump, heat exchanger & cyclone.</p></div><a href="https://engitech.in/3d-equipment-explorer/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="process"><div><span class="badge">B2B Suppliers</span><h2>Verified Industrial Equipment Manufacturers</h2><p>Compare 29+ verified OEMs across dryers, VFDs, pumps, valves & boilers.</p></div><a href="https://engitech.in/suppliers/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">Multi-OEM Tool</span><h2>Industrial Robot Fault Code Finder (50+ Codes)</h2><p>Instant lookup across FANUC, ABB, KUKA, Yaskawa Motoman & Universal Robots.</p></div><a href="https://roboticsengineering.in/industrial-robot-fault-code-finder/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">FANUC</span><h2>SRVO-062 BZAL & SRVO-075 Quick Master Fix</h2><p>Hot-swap 6 V D-cell battery, RES_PCA, axis rotation & witness marks.</p></div><a href="https://roboticsengineering.in/fanuc-srvo-062-bzal-srvo-075-pulse-not-established-reset/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">ABB Robotics</span><h2>IRC5 / OmniCore 50204 Motion Supervision</h2><p>LoadIdentify tooldata, MotionSup tuning limits & dress-pack diagnostics.</p></div><a href="https://roboticsengineering.in/abb-irc5-omnicore-50204-motion-supervision-triggered-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">KUKA</span><h2>KRC4 / KRC5 KSS01133 & KSS01422 Mastering Fix</h2><p>$LOAD determination, 24 V brake check, EMD mastering with load offset.</p></div><a href="https://roboticsengineering.in/kuka-krc4-krc5-kss01133-gear-torque-kss01422-mastering-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">Yaskawa Motoman</span><h2>4107 ABSO, 4315 Collision & 4414 Tracking</h2><p>ER6V battery hot-swap, Home Position marks & Servo Monitor torque.</p></div><a href="https://roboticsengineering.in/yaskawa-motoman-alarm-4107-abso-4315-collision-4414-tracking-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">Universal Robots</span><h2>C204 Path Sanity & C74 48V PSU Fault Fix</h2><p>Base aviation pins, 48 V rail on Energy Eater board & tool I/O.</p></div><a href="https://roboticsengineering.in/universal-robots-c204-path-sanity-c74-48v-psu-fault-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="robot"><div><span class="badge">ROI & Safety</span><h2>Cobot vs 6-Axis Industrial Robot ROI Calculator</h2><p>Shift labor payback, gripper/guarding CAPEX & cycle throughput.</p></div><a href="https://roboticsengineering.in/cobot-vs-industrial-robot-roi-calculator/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="ros"><div><span class="badge">ROS 2</span><h2>TF2 Extrapolation Into Past / Future Fix</h2><p>view_frames, use_sim_time mismatch, chrony <20 ms skew & Nav2 tolerance.</p></div><a href="https://roboticsengineering.in/ros2-tf2-extrapolation-into-past-future-error-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="ros"><div><span class="badge">ROS 2</span><h2>ros2_control Controller Manager Load/Activate Fix</h2><p>URDF joint mismatches, command interface conflicts & Jazzy YAML wildcards.</p></div><a href="https://roboticsengineering.in/ros2-control-controller-manager-failed-to-load-activate-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="ros"><div><span class="badge">Embedded</span><h2>TMC2209 UART, Overtemp & StallGuard Fix</h2><p>1 k-ohm PDN_UART resistor, Vref/RMS math, OTPW 120 C & TCOOLTHRS.</p></div><a href="https://roboticsengineering.in/tmc2209-uart-communication-error-overtemp-stallguard-fix/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+<article class="card" data-c="ros"><div><span class="badge">Controls</span><h2>PID Controller Tuning Calculator & Oscilloscope</h2><p>Ziegler-Nichols & Tyreus-Luyben step-response simulator.</p></div><a href="https://roboticsengineering.in/pid-tuning-robot-motion/" target="_blank" rel="noopener">Open free calculator / chart &rarr;</a></article>
+</div>
 <footer>
   Open-source datasets &amp; Python CLI: <a href="https://github.com/Jignesh257/industrial-vfd-fault-codes-and-engineering-tables">VFD &amp; Plant Tables</a> &middot;
   <a href="https://github.com/Jignesh257/industrial-robot-fault-codes-and-ros2-reference">Robot Alarms &amp; ROS 2</a> &middot;
   <a href="https://github.com/Jignesh257/plc-and-ros2-field-diagnostics-cli">PLC &amp; ROS 2 CLI</a> &middot;
+  Contribute on <a href="https://engitech.in/write-for-us/">EngiTech Write for Us</a> &middot;
   Built by <a href="https://jaadudigital.com/">Jaadu Digital</a>.
 </footer>
 </div>
 <script>
-const ITEMS=[
-  {c:"vfd",b:"Siemens SINAMICS",t:"F30001 & F07801 Overcurrent Checklist",d:"r0949 sub-code capture, 1000 V DC megger limits, p1200 Flying Restart.",u:"https://engitech.in/siemens-sinamics-f30001-f07801-overcurrent-fix/"},
-  {c:"vfd",b:"ABB Drives",t:"ACS580 / ACS880 Fault 2330 & 2310 Fix",d:"Earth leakage capacitance limits past 75 m, EMC screw on IT grids, parameter 31.20.",u:"https://engitech.in/abb-acs580-acs880-2330-earth-leakage-2310-overcurrent-fix/"},
-  {c:"vfd",b:"Danfoss VLT",t:"FC302 Alarm A13 & A14 Reset Guide",d:"AMA tuning 1-29, ramp-up 3-41, switching frequency 14-01, winding resistance spread.",u:"https://engitech.in/danfoss-vlt-fc302-alarm-a13-a14-overcurrent-earth-fault-fix/"},
-  {c:"vfd",b:"Delta VFD",t:"MS300 & C2000 ocA, GFF, ovd Fault Fix",d:"Pr.01-12/13 ramps, Pr.06-01 stall prevention, 800 V DC bus trip checks.",u:"https://engitech.in/delta-vfd-ms300-c2000-oca-gff-ovd-fault-fix/"},
-  {c:"vfd",b:"Schneider Altivar",t:"ATV320 / ATV630 OCF, SCF1 & OBF Recovery",d:"brA decel adaptation, tUn auto-tune, 820 V DC overbraking resistor checks.",u:"https://engitech.in/schneider-altivar-atv320-atv630-ocf-scf1-obf-fault-fix/"},
-  {c:"vfd",b:"Yaskawa",t:"V1000 / A1000 / GA700 oC, GF, ov, oL2 Fix",d:"C1-01/02 ramps, L3-04 stall prevention, C6-02 carrier frequency, U2 fault trace.",u:"https://engitech.in/yaskawa-v1000-a1000-ga700-oc-gf-ov-ol2-fault-fix/"},
-  {c:"vfd",b:"Multi-Brand Tool",t:"Interactive VFD Fault Code Troubleshooter",d:"Search 55+ alarm codes across ABB, Siemens, Danfoss, Delta, Schneider & Yaskawa.",u:"https://engitech.in/vfd-fault-code-troubleshooter/"},
-  {c:"process",b:"Instrumentation",t:"4-20 mA Loop Faults (NAMUR NE43)",d:"Diagnose 0 mA, 3.8 mA & 21.5 mA faults, 250-ohm shunt test & loop headroom.",u:"https://engitech.in/4-20ma-loop-fault-0ma-3-8ma-21-5ma-namur-ne43-troubleshooting/"},
-  {c:"process",b:"Instrumentation",t:"PT100 3-Wire vs 4-Wire Lead Error Fix",d:"IEC 60751 0.385 ohm/C lead error math, oxidized terminal drift & Kelvin checks.",u:"https://engitech.in/pt100-rtd-3-wire-vs-4-wire-lead-resistance-error-fix/"},
-  {c:"process",b:"Pumps & Seals",t:"Mechanical Seal Failures & API Plan 11 vs 53A",d:"Dry running, SiC heat checking, runout <= 0.05 mm & barrier pressure margins.",u:"https://engitech.in/mechanical-seal-failure-modes-dry-running-api-plan-11-53a/"},
-  {c:"process",b:"Piping & Flanges",t:"ASME B16.5 Flange Bolt Torque & PCC-1 Pattern",d:"30/60/100% star passes, nut-factor K anti-seize trap & spiral-wound gasket stops.",u:"https://engitech.in/asme-b16-5-flange-bolt-tightening-star-pattern-torque-guide/"},
-  {c:"process",b:"Calculators",t:"69 Free Industrial Engineering Calculators",d:"Pump power, control valve Cv/Kv, boiler efficiency, AWG voltage drop, steam tables.",u:"https://engitech.in/engineering-tools/"},
-  {c:"robot",b:"FANUC",t:"SRVO-062 BZAL & SRVO-075 Quick Master Fix",d:"Hot-swap 6 V D-cell battery, RES_PCA, axis rotation & witness mark verification.",u:"https://roboticsengineering.in/fanuc-srvo-062-bzal-srvo-075-pulse-not-established-reset/"},
-  {c:"robot",b:"FANUC",t:"SRVO-050 Collision & SRVO-023 Stop Error",d:"Payload schedule inertia checks, 24 V brake slip & disturbance torque tuning.",u:"https://roboticsengineering.in/fanuc-srvo-050-collision-detect-srvo-023-stop-error-excess-fix/"},
-  {c:"robot",b:"ABB Robotics",t:"IRC5 / OmniCore 50204 Motion Supervision",d:"LoadIdentify tooldata, MotionSup tuning limits & dress-pack snag diagnostics.",u:"https://roboticsengineering.in/abb-irc5-omnicore-50204-motion-supervision-triggered-fix/"},
-  {c:"robot",b:"ABB Robotics",t:"IRC5 10036 SMB Battery & Rev Counter Update",d:"SMB battery swap, physical sync marks, memory reconciliation & TCP check.",u:"https://roboticsengineering.in/abb-irc5-10036-smb-battery-lost-revolution-counter-update/"},
-  {c:"robot",b:"KUKA",t:"KRC4 / KRC5 KSS01133 & KSS01422 Mastering Fix",d:"$LOAD determination, 24 V brake check, EMD mastering with load offset.",u:"https://roboticsengineering.in/kuka-krc4-krc5-kss01133-gear-torque-kss01422-mastering-fix/"},
-  {c:"robot",b:"Yaskawa Motoman",t:"4107 ABSO, 4315 Collision & 4414 Tracking",d:"ER6V battery hot-swap, Home Position marks, Tool File & Servo Monitor torque.",u:"https://roboticsengineering.in/yaskawa-motoman-alarm-4107-abso-4315-collision-4414-tracking-fix/"},
-  {c:"robot",b:"Universal Robots",t:"C204 Path Sanity & C74 48V PSU Fault Fix",d:"Base aviation pins, 48 V rail on Energy Eater board, dump resistor & tool I/O.",u:"https://roboticsengineering.in/universal-robots-c204-path-sanity-c74-48v-psu-fault-fix/"},
-  {c:"robot",b:"Multi-OEM Tool",t:"Industrial Robot Fault Code Finder (50+ Codes)",d:"Instant lookup across FANUC, ABB, KUKA, Yaskawa Motoman & Universal Robots.",u:"https://roboticsengineering.in/industrial-robot-fault-code-finder/"},
-  {c:"ros",b:"ROS 2",t:"TF2 Extrapolation Into Past / Future Fix",d:"view_frames, use_sim_time mismatch, chrony <20 ms skew & Nav2 transform_tolerance.",u:"https://roboticsengineering.in/ros2-tf2-extrapolation-into-past-future-error-fix/"},
-  {c:"ros",b:"ROS 2",t:"ros2_control Controller Manager Load/Activate Fix",d:"URDF joint mismatches, command interface conflicts & Jazzy YAML wildcards.",u:"https://roboticsengineering.in/ros2-control-controller-manager-failed-to-load-activate-fix/"},
-  {c:"ros",b:"Embedded / Stepper",t:"TMC2209 UART, Overtemp & StallGuard Fix",d:"1 k-ohm PDN_UART resistor, Vref/RMS math, OTPW 120 C & TCOOLTHRS speed floor.",u:"https://roboticsengineering.in/tmc2209-uart-communication-error-overtemp-stallguard-fix/"},
-  {c:"ros",b:"Robotics Tools",t:"PID Oscilloscope, Cobot ROI & Safety Calculators",d:"Ziegler-Nichols/Tyreus-Luyben tuner, ISO/TS 15066 force calc & LiPo SOC charts.",u:"https://roboticsengineering.in/tools/"}
-];
 let cat="all";
-const grid=document.getElementById("grid"),q=document.getElementById("q");
-function render(){
+const q=document.getElementById("q"),cards=Array.from(document.querySelectorAll("#grid .card"));
+function filterCards(){
   const s=q.value.trim().toLowerCase();
-  const list=ITEMS.filter(x=>(cat==="all"||x.c===cat)&&(!s||(x.b+" "+x.t+" "+x.d).toLowerCase().includes(s)));
-  grid.innerHTML=list.map(x=>`<article class="card"><div><span class="badge">${x.b}</span><h2>${x.t}</h2><p>${x.d}</p></div><a href="${x.u}" target="_blank" rel="noopener">Open free guide / tool &rarr;</a></article>`).join("");
+  cards.forEach(el=>{
+    const okCat=(cat==="all"||el.dataset.c===cat);
+    const okTxt=(!s||el.textContent.toLowerCase().includes(s));
+    el.style.display=(okCat&&okTxt)?"flex":"none";
+  });
 }
 document.getElementById("tabs").addEventListener("click",e=>{
   if(!e.target.dataset.cat)return;
   cat=e.target.dataset.cat;
   document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.cat===cat));
-  render();
+  filterCards();
 });
-q.addEventListener("input",render);
-render();
+q.addEventListener("input",filterCards);
 </script>
 </body>
 </html>
